@@ -1,0 +1,21 @@
+# Secrets - never commit
+*.key
+*.pem
+*.token
+*.env
+credentials/
+*.sqlite
+*.db
+lancedb-pro/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp
+*.tmp
+*.temp
